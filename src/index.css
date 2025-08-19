@@ -1,0 +1,261 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 2rem;
+  font-family: "Poppins", sans-serif;
+  color: #2d3748;
+  font-weight: 400;
+  background-color: #f7fafc;
+}
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  font-family: "Playfair Display", serif;
+  font-size: 6.5rem;
+  text-transform: capitalize;
+  font-weight: 700;
+  letter-spacing: -1px;
+  padding: 3.2rem 0;
+  color: white;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.add-form {
+  background-color: #4f46e5;
+  padding: 3.2rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.6rem;
+  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+
+h3 {
+  margin-right: 1.6rem;
+  font-size: 2.2rem;
+  color: white;
+  font-weight: 500;
+}
+
+button,
+select,
+input {
+  background-color: #f9fafb;
+  color: #374151;
+  font-family: inherit;
+  border: none;
+  border-radius: 12px;
+  padding: 1.2rem 2.4rem;
+  font-weight: 500;
+  font-size: 1.6rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+button:hover,
+select:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Fix for select icon alignment */
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23374151' viewBox='0 0 16 16'><path d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 1.2rem center;
+  padding-right: 3.6rem;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.add-form button {
+  text-transform: uppercase;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: white;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.list {
+  background: linear-gradient(135deg, #334155 0%, #1e293b 100%);
+  color: #f8fafc;
+  padding: 4rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  gap: 3.2rem;
+  align-items: center;
+  overflow-y: auto;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.actions button,
+.list select {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  padding: 0.8rem 4rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  border-radius: 8px;
+  margin: 0 0.4rem;
+}
+
+.actions button {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+}
+
+.list ul {
+  list-style: none;
+  width: 90%;
+  max-height: 100%;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  justify-content: center;
+  align-content: start;
+}
+
+.list li {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 1.6rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.list li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+input[type="checkbox"] {
+  height: 2rem;
+  width: 2rem;
+  accent-color: #f59e0b;
+  cursor: pointer;
+}
+
+.list li button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  padding: 0.8rem;
+  color: #f59e0b;
+  margin-left: auto;
+  box-shadow: none;
+}
+
+.list li button:hover {
+  color: #dc2626;
+  transform: scale(1.2);
+  box-shadow: none;
+}
+
+.stats {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  text-align: center;
+  font-weight: 700;
+  padding: 2.4rem 0;
+  color: white;
+  font-size: 1.8rem;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+  html {
+    font-size: 56.25%;
+  }
+  
+  h1 {
+    font-size: 5rem;
+    padding: 2.4rem 1rem;
+  }
+  
+  .add-form {
+    flex-direction: column;
+    padding: 2.4rem 1.6rem;
+  }
+  
+  h3 {
+    margin-right: 0;
+    margin-bottom: 1rem;
+  }
+  
+  .list ul {
+    width: 95%;
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  html {
+    font-size: 50%;
+  }
+  
+  h1 {
+    font-size: 4rem;
+    padding: 2rem 1rem;
+  }
+  
+  button,
+  select,
+  input {
+    padding: 1rem 1.6rem;
+  }
+  
+  /* Adjust select padding on small screens */
+  select {
+    background-position: right 1rem center;
+    padding-right: 3rem;
+  }
+  
+  .list {
+    padding: 2.4rem 1rem;
+  }
+  
+  .list li {
+    padding: 1.2rem;
+  }
+  
+  .stats {
+    padding: 2rem 1rem;
+  }
+}
